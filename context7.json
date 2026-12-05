@@ -1,0 +1,9 @@
+{
+  "projectTitle": "nbrain-mena-postgres: Pure PostgreSQL PL/pgSQL Extension for In-Database ZATCA TLV Base64 QR, MENA/Maghreb VAT & Arab IBAN MOD-97",
+  "description": "nbrain-mena-postgres: Pure PostgreSQL PL/pgSQL Extension for In-Database ZATCA TLV Base64 QR, MENA/Maghreb VAT & Arab IBAN MOD-97 by Eng. Nadeem Mohamed Badr El-Din (nadeembadr.com) at NBrain (nbra.in).",
+  "excludeFolders": [
+    ".git",
+    "__pycache__",
+    "tests"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "name": "nbrain_mena",
+  "abstract": "Pure PL/pgSQL extension for Saudi ZATCA TLV QR generation, exact NUMERIC MENA VAT, and Arab IBAN MOD-97 validation",
+  "description": "Zero-C-compilation pure PL/pgSQL extension compatible with PostgreSQL 13-17, Supabase, Neon, Google AlloyDB, and Cloud SQL. Engineered by Eng. Nadeem Mohamed Badr El-Din (nadeembadr.com) at NBrain (nbra.in).",
+  "version": "1.0.0",
+  "maintainer": [
+    "Eng. Nadeem Mohamed Badr El-Din <hi@nadeembadr.com>"
+  ],
+  "license": "mit",
+  "provides": {
+    "nbrain_mena": {
+      "file": "sql/nbrain_mena--1.0.0.sql",
+      "version": "1.0.0",
+      "abstract": "Pan-MENA E-Invoicing & Arab IBAN functions for PostgreSQL"
+    }
+  },
+  "resources": {
+    "homepage": "https://nbra.in/tools",
+    "repository": {
+      "url": "https://github.com/NBrain-Studio/nbrain-mena-postgres.git",
+      "web": "https://github.com/NBrain-Studio/nbrain-mena-postgres",
+      "type": "git"
+    }
+  },
+  "meta-spec": {
+    "version": "1.0.0",
+    "url": "https://pgxn.org/meta/spec.txt"
+  },
+  "tags": [
+    "zatca",
+    "einvoicing",
+    "vat",
+    "iban",
+    "mena",
+    "saudi",
+    "supabase"
+  ]
+}

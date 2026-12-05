@@ -1,0 +1,4 @@
+# NBrain Pan-MENA E-Invoicing & Banking Compliance PostgreSQL Extension
+comment = 'In-database Saudi ZATCA TLV Base64 QR, exact NUMERIC MENA/Maghreb VAT, Egypt ETA, UAE TRN, Morocco ICE & 18-Arab-Country IBAN MOD-97'
+default_version = '1.0.0'
+relocatable = true
